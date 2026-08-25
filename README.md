@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Backend Developer focused on building scalable applications using MERN and Python stack.<br>Currently Working on AI Integration and LLM Engineering while actively contributing to Open Source.<br><br>Skilled in ReactJS, NodeJS, ExpressJS, MongoDB, Python, and AI-powered workflows.
 
 
